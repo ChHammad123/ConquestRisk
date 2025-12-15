@@ -12,8 +12,13 @@ public class Login : MonoBehaviour
 
     public Text[] inputFields;
 
-    
+
     private readonly string loginURL = "http://" + IpProvider.ip + "/RiskApi/api/Hammad/login";
+
+    void Start()
+    {
+
+    }
 
     public void LoginPlayer()
     {
@@ -33,7 +38,7 @@ public class Login : MonoBehaviour
         {
             yield return request.SendWebRequest();
 
-            if (request.isHttpError || request.isNetworkError )
+            if (request.isHttpError || request.isNetworkError)
             {
                 inputFields[0].text = " ";
                 inputFields[1].text = " ";
@@ -51,7 +56,7 @@ public class Login : MonoBehaviour
 
                 if (data.Count != 0)
                 {
-                    for(int i=0;i<data.Count;i++)
+                    for (int i = 0; i < data.Count; i++)
                         Debug.Log("Every Data is " + data[i]);
 
                     PlayerPrefs.SetInt("id", data[0]);
@@ -62,7 +67,7 @@ public class Login : MonoBehaviour
                     PlayerPrefs.SetInt("loginFirst", 2);
                     PlayerPrefs.Save();
 
-                    Debug.Log("Player Id is "+PlayerPrefs.GetInt("id"));
+                    Debug.Log("Player Id is " + PlayerPrefs.GetInt("id"));
 
                     UnityEngine.SceneManagement.SceneManager.LoadScene(0);
                 }

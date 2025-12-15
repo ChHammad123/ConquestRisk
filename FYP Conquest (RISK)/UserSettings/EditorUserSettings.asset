@@ -6,25 +6,25 @@ EditorUserSettings:
   serializedVersion: 4
   m_ConfigSettings:
     RecentlyUsedSceneGuid-0:
-      value: 57500c515d060b0a0c560f2712270b4445161a287a7d71612e2d4964e7b53661
-      flags: 0
-    RecentlyUsedSceneGuid-1:
-      value: 5052045001010c0f5c5a5e23447a5b44464e19782929743274701f36e0b4613c
-      flags: 0
-    RecentlyUsedSceneGuid-2:
-      value: 5652570257015159590b0e7416730b4444161e7b7b7125327d701962b5b3653b
-      flags: 0
-    RecentlyUsedSceneGuid-3:
-      value: 5502565053500858540c5d75407b0e44404e4b7b7c7c24342f281b61e1e4623b
-      flags: 0
-    RecentlyUsedSceneGuid-4:
       value: 5653005e52000f035d58097b157008444e151a2b782d7669797d4564e7e1306c
       flags: 0
-    RecentlyUsedSceneGuid-5:
+    RecentlyUsedSceneGuid-1:
+      value: 0601570204570c5e5a5c542612775a44424e1e28297b75677f714836b6b9636b
+      flags: 0
+    RecentlyUsedSceneGuid-2:
       value: 5554035050570b0f5f0a5c77157b0744414e497a297b7731787c4e63b3b2323b
       flags: 0
-    RecentlyUsedSceneGuid-6:
+    RecentlyUsedSceneGuid-3:
       value: 57550c545c545d0d08560f7312725c4442151b72797a76312c714e32e7b3373b
+      flags: 0
+    RecentlyUsedSceneGuid-4:
+      value: 5052045001010c0f5c5a5e23447a5b44464e19782929743274701f36e0b4613c
+      flags: 0
+    RecentlyUsedSceneGuid-5:
+      value: 0755070703565a5d095b0d2644775b44424e192f7e7a25637e284860b5e66c68
+      flags: 0
+    RecentlyUsedSceneGuid-6:
+      value: 5652570257015159590b0e7416730b4444161e7b7b7125327d701962b5b3653b
       flags: 0
     RecentlyUsedSceneGuid-7:
       value: 5206575f07540b5d095609701427094410154e727f7e23337b711836b0b0636b
@@ -67,4 +67,5 @@ EditorUserSettings:
   m_VCHierarchyOverlayIcons: 1
   m_VCOtherOverlayIcons: 1
   m_VCAllowAsyncUpdate: 1
+  m_VCScanLocalPackagesOnConnect: 1
   m_ArtifactGarbageCollection: 1

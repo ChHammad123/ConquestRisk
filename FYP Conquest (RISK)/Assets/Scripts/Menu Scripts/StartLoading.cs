@@ -17,6 +17,13 @@ public class StartLoading : MonoBehaviour
 
     public void Start()
     {
+        PlayerPrefs.SetInt("id", 1);
+        PlayerPrefs.SetString("username", "Hammad");
+        PlayerPrefs.SetString("password", "0000");
+        PlayerPrefs.SetString("color", "red");
+        PlayerPrefs.SetString("avatar", "4");
+        PlayerPrefs.SetInt("loginFirst", 2);
+
         checkedForLoginorSignUp();
 
         Invoke("LoadAfterDelay", delay);
